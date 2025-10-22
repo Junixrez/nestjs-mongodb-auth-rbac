@@ -513,10 +513,6 @@ db.users.updateOne(
 - Verify all required fields are provided
 - Ensure data types are correct
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
@@ -525,10 +521,10 @@ Feel free to check the [issues page](https://github.com/yourusername/nestjs-mong
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Elsayed Ezzat**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+- GitHub: [@Junixrez](https://github.com/Junixrez)
+- LinkedIn: [Elsayed Ezzat](https://linkedin.com/in/elsayedezzat)
 
 ## ⭐ Show your support
 
